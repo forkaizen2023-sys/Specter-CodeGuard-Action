@@ -1,0 +1,27 @@
+# action.yml
+
+name: 'Specter-CodeGuard-AI'
+description: 'Un guardia de IA que revisa PRs en busca de vulnerabilidades.'
+author: 'TuNombreAqui'
+
+# 1. Entradas (Inputs)
+# Lo que el usuario de la acción debe proporcionar.
+inputs:
+  github-token:
+    description: 'El GITHUB_TOKEN para autenticarse con la API de GitHub.'
+    required: true
+  n8n-webhook-url:
+    description: 'La URL del webhook de n8n para el análisis asíncrono.'
+    required: true
+
+# 2. Lógica (Runs)
+# Le decimos a GitHub que use Node.js y que el archivo "main" es index.js
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
+
+# 3. Branding (Opcional, pero profesional)
+# Así se verá en el Marketplace de GitHub
+branding:
+  icon: 'shield'
+  color: 'purple'

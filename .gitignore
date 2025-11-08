@@ -1,0 +1,18 @@
+# Archivos de dependencia local (¡El más importante!)
+node_modules/
+
+# Archivos de entorno (NUNCA subir)
+.env
+*.env
+
+# Archivos de build (¡NO ignores dist/!)
+# La siguiente línea debe estar COMENTADA (con #) o no existir
+# dist/
+
+# Archivos de log
+npm-debug.log
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
